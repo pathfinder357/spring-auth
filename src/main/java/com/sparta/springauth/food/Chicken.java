@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
 @Component
-@Primary // primary가
+@Primary //
 public class Chicken implements Food {
 	@Override
 	public void eat() {
