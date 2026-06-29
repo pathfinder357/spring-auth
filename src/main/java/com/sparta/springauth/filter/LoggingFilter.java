@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
 import java.io.IOException;
 
 @Slf4j(topic = "LoggingFilter")
-@Component
+// @Component
 @Order(1) // 인증 및 인가를 실행한는 필터보다 먼저 실행하고 싶게 우선순위를 1(첫) 설정
 public class LoggingFilter implements Filter {
 	@Override
